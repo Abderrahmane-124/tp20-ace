@@ -102,3 +102,9 @@ GET http://localhost:8888/SERVICE-CAR/api/car
 
 ---
 
+## Cpatures d'ecran
+<img width="838" height="314" alt="Screenshot 2025-12-09 150737" src="https://github.com/user-attachments/assets/18903380-f6e3-42a8-b179-0388f68310ab" />
+
+<img width="673" height="442" alt="Screenshot 2025-12-09 155205" src="https://github.com/user-attachments/assets/b3ba9823-4bcb-42e9-aed6-976d987e9c20" />
+
+<img width="1903" height="1050" alt="Screenshot 2025-12-09 155222" src="https://github.com/user-attachments/assets/75f8a96c-4718-4c9a-8457-ba5ed63b2b2e" />
